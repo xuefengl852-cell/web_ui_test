@@ -1,0 +1,21 @@
+[tool.pytest.ini_options]
+
+# 控制台日志格式（确保包含关键信息）
+# 禁用 pytest 默认的日志捕获限制
+log_cli = true  # 强制开启控制台日志输出（关键！）
+log_cli_level = "INFO"  # 控制台日志级别
+log_cli_format = "%(asctime)s - %(name)s - %(levelname)s - %(filename)s:%(lineno)d - %(message)s"
+log_cli_date_format = "%m-%d %H:%M:%S"
+#log文件日志信息,自定义
+log_file_level = "DEBUG"
+log_file_path = "./logs/interface"
+log_file_max_count = 10
+
+testpaths = [
+    "tests"
+]
+#测试标记
+markers = [
+    "smoke: 冒烟测试",
+    "database: 需要数据库测试"
+]

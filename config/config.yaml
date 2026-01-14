@@ -1,0 +1,19 @@
+current_env: "test"
+# 支持 Chrome/Firefox/Edge
+web:
+  browser: "chrome"
+  headless: false    # 是否无头模式（true=无界面，false=有界面，新手建议false）
+  implicit_wait: 10
+
+environments:
+  #开发环境
+  dev:
+   base_url: "http://192.168.101.3:7100"
+  #测试环境
+  test:
+    base_url: "http://192.168.101.3:7100/"
+  #生产环境
+  prod:
+    base_url: "http://192.168.101.3:7100/"
+
+

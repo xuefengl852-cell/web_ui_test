@@ -1,0 +1,1 @@
+01-13 20:47:43 - selenium.webdriver.common.driver_finder - DEBUG - driver_finder.py:60 - Skipping Selenium Manager; path to firefox driver specified in Service class: D:\interfaceTest\drivers\geckodriver.exe
